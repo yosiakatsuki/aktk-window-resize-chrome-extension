@@ -1,9 +1,8 @@
 // プリセットの初期値（設定画面の「初期値に戻す」でもこの内容に戻る）
 const DEFAULT_PRESETS = [
-	{ width: 1440, height: 900 },
-	{ width: 1280, height: 800 },
+	{ width: 1440, height: 810 },
+	{ width: 1280, height: 720 },
 	{ width: 768, height: 1024 },
-	{ width: 375, height: 812 },
 ];
 
 // 入力できるサイズの範囲
