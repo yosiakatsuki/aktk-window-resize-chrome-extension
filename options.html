@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<title>AKTK Window Resize の設定</title>
+	<link rel="stylesheet" href="options.css">
+</head>
+<body>
+	<main class="container">
+		<h1>プリセットの設定</h1>
+		<p class="lead">ポップアップに表示するサイズと、その並び順を設定します。変更は自動で保存されます。</p>
+
+		<section class="section">
+			<h2>プリセット一覧</h2>
+			<ol class="preset-list" id="preset-list"></ol>
+			<p class="note" id="preset-empty" hidden>プリセットがありません。下のフォームから追加してください。</p>
+		</section>
+
+		<section class="section">
+			<h2>プリセットを追加</h2>
+			<form class="add-form" id="add-form">
+				<label>幅 <input type="number" id="add-width" inputmode="numeric" required></label>
+				<span>×</span>
+				<label>高さ <input type="number" id="add-height" inputmode="numeric" required></label>
+				<button type="submit" class="button button--primary">追加</button>
+			</form>
+		</section>
+
+		<section class="section">
+			<button type="button" class="button" id="reset">初期値に戻す</button>
+		</section>
+
+		<p class="status" id="status" role="status" aria-live="polite"></p>
+	</main>
+
+	<script src="defaults.js"></script>
+	<script src="options.js"></script>
+</body>
+</html>
