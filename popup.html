@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<title>表示領域のサイズを変更</title>
+	<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+	<section class="current">
+		<span class="current__label">現在の表示領域</span>
+		<span class="current__size" id="current-size">-</span>
+	</section>
+
+	<p class="message" id="message" role="status" aria-live="polite" hidden></p>
+
+	<section class="section">
+		<h2 class="section__title">プリセット</h2>
+		<div class="presets" id="presets"></div>
+		<p class="note" id="presets-empty" hidden>プリセットがありません。設定から追加できます。</p>
+	</section>
+
+	<section class="section">
+		<h2 class="section__title">サイズを指定</h2>
+		<form class="custom" id="custom-form">
+			<input type="number" id="custom-width" placeholder="幅" inputmode="numeric" aria-label="幅">
+			<span>×</span>
+			<input type="number" id="custom-height" placeholder="高さ" inputmode="numeric" aria-label="高さ">
+			<button type="submit" class="button button--primary">適用</button>
+		</form>
+	</section>
+
+	<footer class="footer">
+		<a href="#" id="open-options">プリセットの設定</a>
+	</footer>
+
+	<script src="defaults.js"></script>
+	<script src="popup.js"></script>
+</body>
+</html>
