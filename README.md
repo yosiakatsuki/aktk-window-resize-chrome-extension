@@ -46,3 +46,4 @@ Chromeウェブストアには公開せず、ローカルで読み込んで使�
 - `defaults.js`：プリセットの初期値と、入力値のチェック処理
 - `popup.html`／`popup.css`／`popup.js`：ツールバーのアイコンから開くポップアップ
 - `options.html`／`options.css`／`options.js`：プリセットの設定画面
+- `icons/`：拡張機能のアイコン（16・32・48・128px）
